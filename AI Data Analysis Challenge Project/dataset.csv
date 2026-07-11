@@ -1,0 +1,31 @@
+OrderID,Product,Category,City,CustomerAge,Sales,Quantity,Date
+1001,Wireless Mouse,Electronics,Karachi,28,1500,3,2024-01-05
+1002,Office Chair,Furniture,Lahore,35,7500,1,2024-01-06
+1003,Bluetooth Speaker,Electronics,Karachi,22,3200,2,2024-01-07
+1004,Notebook Set,Stationery,Islamabad,41,600,5,2024-01-08
+1005,Study Desk,Furniture,Lahore,30,9800,1,2024-01-09
+1006,Smartphone Case,Electronics,Karachi,26,900,4,2024-01-10
+1007,Table Lamp,Furniture,Islamabad,45,2200,2,2024-01-11
+1008,Gel Pens,Stationery,Karachi,19,350,10,2024-01-12
+1009,Laptop Stand,Electronics,Lahore,33,2800,2,2024-01-13
+1010,Bookshelf,Furniture,Islamabad,29,6500,1,2024-01-14
+1011,USB Cable,Electronics,Karachi,24,450,6,2024-01-15
+1012,Sketchbook,Stationery,Lahore,38,700,3,2024-01-16
+1013,Office Chair,Furniture,Karachi,27,7500,1,2024-01-17
+1014,Wireless Mouse,Electronics,Islamabad,31,1500,2,2024-01-18
+1015,Highlighters,Stationery,Karachi,23,300,8,2024-01-19
+1016,Smartwatch,Electronics,Lahore,36,15000,1,2024-01-20
+1017,Study Desk,Furniture,Karachi,40,9800,1,2024-01-21
+1018,Notebook Set,Stationery,Islamabad,25,600,4,2024-01-22
+1019,Bluetooth Speaker,Electronics,Karachi,32,3200,3,2024-01-23
+1020,Table Lamp,Furniture,Lahore,28,2200,2,2024-01-24
+1021,Laptop Stand,Electronics,Islamabad,34,2800,1,2024-01-25
+1022,Gel Pens,Stationery,Karachi,21,350,12,2024-01-26
+1023,Bookshelf,Furniture,Lahore,39,6500,1,2024-01-27
+1024,Smartphone Case,Electronics,Karachi,27,900,5,2024-01-28
+1025,Sketchbook,Stationery,Islamabad,30,700,2,2024-01-29
+1026,Smartwatch,Electronics,Karachi,29,15000,2,2024-01-30
+1027,USB Cable,Electronics,Lahore,26,450,7,2024-01-31
+1028,Office Chair,Furniture,Islamabad,42,7500,1,2024-02-01
+1029,Highlighters,Stationery,Karachi,20,300,9,2024-02-02
+1030,Wireless Mouse,Electronics,Karachi,33,1500,4,2024-02-03
